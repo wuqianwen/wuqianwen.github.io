@@ -17,7 +17,7 @@ I am Qianwen Wu, currently pursuing my Ph.D. at People's Public Security Univers
 
 ## Professional Experience
 
-*   **[Your Job Title]**, Criminal Investigation Police University of China (CIPUC), [Start Year] - Present
+*   **Teaching Assistant**, Criminal Investigation Police University of China (CIPUC), [2023.07] - Present
 
 ## Contact
 
